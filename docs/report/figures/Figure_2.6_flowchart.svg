@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="403.2pt" height="547.2pt" viewBox="0 0 403.2 547.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:18:40.055687</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 547.2 
+L 403.2 547.2 
+L 403.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.1856 27.216 
+L 279.0144 27.216 
+Q 282.24 27.216 282.24 23.9904 
+L 282.24 8.2656 
+Q 282.24 5.04 279.0144 5.04 
+L 124.1856 5.04 
+Q 120.96 5.04 120.96 8.2656 
+L 120.96 23.9904 
+Q 120.96 27.216 124.1856 27.216 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #e4f4ee; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 124.1856 63.504 
+L 279.0144 63.504 
+Q 282.24 63.504 282.24 60.2784 
+L 282.24 44.5536 
+Q 282.24 41.328 279.0144 41.328 
+L 124.1856 41.328 
+Q 120.96 41.328 120.96 44.5536 
+L 120.96 60.2784 
+Q 120.96 63.504 124.1856 63.504 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 149.184 96.768 
+L 201.6 76.608 
+L 254.016 96.768 
+L 201.6 116.928 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.128 147.168 
+L 88.704 122.976 
+L 161.28 147.168 
+L 88.704 171.36 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 28.224 205.632 
+L 88.704 185.472 
+L 149.184 205.632 
+L 88.704 225.792 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 19.3536 268.128 
+L 158.0544 268.128 
+Q 161.28 268.128 161.28 264.9024 
+L 161.28 243.1296 
+Q 161.28 239.904 158.0544 239.904 
+L 19.3536 239.904 
+Q 16.128 239.904 16.128 243.1296 
+L 16.128 264.9024 
+Q 16.128 268.128 19.3536 268.128 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 24.192 306.432 
+L 88.704 282.24 
+L 153.216 306.432 
+L 88.704 330.624 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 35.4816 374.976 
+L 141.9264 374.976 
+Q 145.152 374.976 145.152 371.7504 
+L 145.152 354.0096 
+Q 145.152 350.784 141.9264 350.784 
+L 35.4816 350.784 
+Q 32.256 350.784 32.256 354.0096 
+L 32.256 371.7504 
+Q 32.256 374.976 35.4816 374.976 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdebe0; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 245.952 147.168 
+L 298.368 124.992 
+L 350.784 147.168 
+L 298.368 169.344 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 229.824 205.632 
+L 298.368 181.44 
+L 366.912 205.632 
+L 298.368 229.824 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 241.92 266.112 
+L 298.368 243.936 
+L 354.816 266.112 
+L 298.368 288.288 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 205.632 322.56 
+L 249.984 302.4 
+L 294.336 322.56 
+L 249.984 342.72 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 212.8896 380.016 
+L 287.0784 380.016 
+Q 290.304 380.016 290.304 376.7904 
+L 290.304 357.0336 
+Q 290.304 353.808 287.0784 353.808 
+L 212.8896 353.808 
+Q 209.664 353.808 209.664 357.0336 
+L 209.664 376.7904 
+Q 209.664 380.016 212.8896 380.016 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 309.6576 380.016 
+L 383.8464 380.016 
+Q 387.072 380.016 387.072 376.7904 
+L 387.072 357.0336 
+Q 387.072 353.808 383.8464 353.808 
+L 309.6576 353.808 
+Q 306.432 353.808 306.432 357.0336 
+L 306.432 376.7904 
+Q 306.432 380.016 309.6576 380.016 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fbe5e4; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 197.568 423.36 
+L 258.048 399.168 
+L 318.528 423.36 
+L 258.048 447.552 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 31.4496 437.472 
+L 145.9584 437.472 
+Q 149.184 437.472 149.184 434.2464 
+L 149.184 412.4736 
+Q 149.184 409.248 145.9584 409.248 
+L 31.4496 409.248 
+Q 28.224 409.248 28.224 412.4736 
+L 28.224 434.2464 
+Q 28.224 437.472 31.4496 437.472 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #e4f4ee; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 91.9296 515.2896 
+L 311.2704 515.2896 
+Q 314.496 515.2896 314.496 512.064 
+L 314.496 493.5168 
+Q 314.496 490.2912 311.2704 490.2912 
+L 91.9296 490.2912 
+Q 88.704 490.2912 88.704 493.5168 
+L 88.704 512.064 
+Q 88.704 515.2896 91.9296 515.2896 
+z
+" clip-path="url(#pe8943c8301)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 149.184 96.768 
+L 88.704 96.768 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 6.048 147.168 
+L 16.128 147.168 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 6.048 205.632 
+L 28.224 205.632 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 6.048 306.432 
+L 24.192 306.432 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 254.016 96.768 
+L 298.368 96.768 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 241.92 266.112 
+L 229.824 266.112 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 354.816 266.112 
+L 362.88 266.112 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 350.784 147.168 
+L 397.152 147.168 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 366.912 205.632 
+L 397.152 205.632 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 205.632 322.56 
+L 187.488 322.56 
+L 187.488 475.776 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 88.704 374.976 
+L 88.704 389.088 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 88.704 389.088 
+L 346.752 389.088 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 249.984 380.2176 
+L 249.984 389.088 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 346.752 380.2176 
+L 346.752 389.088 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 318.528 423.36 
+L 397.152 423.36 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 6.048 147.168 
+L 6.048 475.776 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 397.152 147.168 
+L 397.152 475.776 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 88.704 437.472 
+L 88.704 475.776 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 6.048 475.776 
+L 397.152 475.776 
+" clip-path="url(#pe8943c8301)" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="201.6" y="18.185953" transform="rotate(-0 201.6 18.185953)">Packet delivered by the capture filter</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="201.6" y="54.473953" transform="rotate(-0 201.6 54.473953)">Read header fields (parse_packet)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(190.670938 94.863934)">Packet</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(192.720937 102.596534)">type?</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 201.6 27.4176 
+Q 201.6 34.272 201.6 40.120169 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 203.4 36.520169 
+L 201.6 40.120169 
+L 199.8 36.520169 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 201.6 63.7056 
+Q 201.6 70.1568 201.6 75.601769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 203.4 72.001769 
+L 201.6 75.601769 
+L 199.8 72.001769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 88.704 96.768 
+Q 88.704 109.872 88.704 121.969769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 90.504 118.369769 
+L 88.704 121.969769 
+L 86.904 118.369769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_22">
+     <path d="M 93.79725 93.943525 
+L 131.99475 93.943525 
+L 131.99475 85.077275 
+L 93.79725 85.077275 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="112.896" y="91.432275" transform="rotate(-0 112.896 91.432275)">TCP / UDP</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.4px; font-family: 'Times New Roman'; fill: #191919" transform="translate(60.651063 141.967534)">Counts as a probe?</text>
+    <text style="font-size: 7.4px; font-family: 'Times New Roman'; fill: #191919" transform="translate(40.808078 148.945734)">(no ACK/RST, or UDP not from</text>
+    <text style="font-size: 7.4px; font-family: 'Times New Roman'; fill: #191919" transform="translate(67.542313 155.923934)">a service port)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="88.704" y="207.601922" transform="rotate(-0 88.704 207.601922)">Trusted sender?</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(28.099625 251.888125)">Add port to the sender's 10 s window;</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(45.047125 259.987625)">drop entries older than 10 s</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(66.613969 304.535622)">More than 20</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(63.617125 312.268222)">different ports?</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="88.704" y="364.866734" transform="rotate(-0 88.704 364.866734)">Port Scan alert: High</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 88.704 171.36 
+Q 88.704 178.416 88.704 184.465769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 90.504 180.865769 
+L 88.704 184.465769 
+L 86.904 180.865769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <g id="patch_24">
+     <path d="M 96.19475 182.647525 
+L 109.43725 182.647525 
+L 109.43725 173.781275 
+L 96.19475 173.781275 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="102.816" y="180.136275" transform="rotate(-0 102.816 180.136275)">Yes</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 88.704 225.792 
+Q 88.704 232.848 88.704 238.897769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 90.504 235.297769 
+L 88.704 238.897769 
+L 86.904 235.297769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_26">
+     <path d="M 95.11125 237.079525 
+L 106.48875 237.079525 
+L 106.48875 228.213275 
+L 95.11125 228.213275 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="100.8" y="234.568275" transform="rotate(-0 100.8 234.568275)">No</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 88.704 268.128 
+Q 88.704 275.184 88.704 281.233769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 90.504 277.633769 
+L 88.704 281.233769 
+L 86.904 277.633769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 88.704 330.624 
+Q 88.704 340.704 88.704 349.777769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 90.504 346.177769 
+L 88.704 349.777769 
+L 86.904 346.177769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <g id="patch_29">
+     <path d="M 96.19475 344.330725 
+L 109.43725 344.330725 
+L 109.43725 335.464475 
+L 96.19475 335.464475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="102.816" y="341.819475" transform="rotate(-0 102.816 341.819475)">Yes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="13.5072" y="140.7168" transform="rotate(-0 13.5072 140.7168)">No</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="19.5552" y="199.1808" transform="rotate(-0 19.5552 199.1808)">Yes</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="17.5392" y="299.9808" transform="rotate(-0 17.5392 299.9808)">No</text>
+   </g>
+   <g id="patch_30">
+    <path d="M 298.368 96.768 
+Q 298.368 109.872 298.368 121.969769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 300.168 118.369769 
+L 298.368 121.969769 
+L 296.568 118.369769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <g id="patch_31">
+     <path d="M 267.61075 93.943525 
+L 284.77325 93.943525 
+L 284.77325 85.077275 
+L 267.61075 85.077275 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="276.192" y="91.432275" transform="rotate(-0 276.192 91.432275)">ARP</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="298.368" y="149.130234" transform="rotate(-0 298.368 149.130234)">ARP reply?</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(258.036516 203.828128)">Sender MAC differs from</text>
+    <text style="font-size: 7.8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(267.17775 211.183528)">the expected MAC?</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(278.706578 264.207934)">Sender IP is</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(276.853891 271.940534)">the gateway?</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(233.764875 320.756128)">Trusted IP</text>
+    <text style="font-size: 7.8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(235.143281 328.111528)">or MAC?</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(224.53525 364.858437)">ARP Spoofing:</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(235.540875 372.676812)">Medium</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(321.30325 364.858437)">ARP Spoofing:</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(333.646375 372.676812)">Critical</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 298.368 169.344 
+Q 298.368 175.392 298.368 180.433769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 300.168 176.833769 
+L 298.368 180.433769 
+L 296.568 176.833769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <g id="patch_33">
+     <path d="M 305.85875 179.825125 
+L 319.10125 179.825125 
+L 319.10125 170.958875 
+L 305.85875 170.958875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="312.48" y="177.313875" transform="rotate(-0 312.48 177.313875)">Yes</text>
+   </g>
+   <g id="patch_34">
+    <path d="M 298.368 229.824 
+Q 298.368 236.88 298.368 242.929769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 300.168 239.329769 
+L 298.368 242.929769 
+L 296.568 239.329769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <g id="patch_35">
+     <path d="M 305.85875 240.708325 
+L 319.10125 240.708325 
+L 319.10125 231.842075 
+L 305.85875 231.842075 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="312.48" y="238.197075" transform="rotate(-0 312.48 238.197075)">Yes</text>
+   </g>
+   <g id="patch_36">
+    <path d="M 229.824 266.112 
+Q 229.824 288.6912 229.824 310.264169 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 231.624 306.664169 
+L 229.824 310.264169 
+L 228.024 306.664169 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <g id="patch_37">
+     <path d="M 224.13525 286.673125 
+L 235.51275 286.673125 
+L 235.51275 277.806875 
+L 224.13525 277.806875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="229.824" y="284.161875" transform="rotate(-0 229.824 284.161875)">No</text>
+   </g>
+   <g id="patch_38">
+    <path d="M 362.88 266.112 
+Q 362.88 309.8592 362.88 352.600169 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 364.68 349.000169 
+L 362.88 352.600169 
+L 361.08 349.000169 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_26">
+    <g id="patch_39">
+     <path d="M 356.25875 302.801125 
+L 369.50125 302.801125 
+L 369.50125 293.934875 
+L 356.25875 293.934875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="362.88" y="300.289875" transform="rotate(-0 362.88 300.289875)">Yes</text>
+   </g>
+   <g id="patch_40">
+    <path d="M 249.984 342.72 
+Q 249.984 348.1632 249.984 352.600169 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 251.784 349.000169 
+L 249.984 352.600169 
+L 248.184 349.000169 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_27">
+    <g id="patch_41">
+     <path d="M 256.39125 351.991525 
+L 267.76875 351.991525 
+L 267.76875 343.125275 
+L 256.39125 343.125275 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="262.08" y="349.480275" transform="rotate(-0 262.08 349.480275)">No</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="373.968" y="140.7168" transform="rotate(-0 373.968 140.7168)">No</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="382.032" y="199.1808" transform="rotate(-0 382.032 199.1808)">No</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="197.568" y="316.1088" transform="rotate(-0 197.568 316.1088)">Yes</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(230.382609 421.463622)">Same alert in the</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(231.402484 429.196222)">last 60 seconds?</text>
+   </g>
+   <g id="patch_42">
+    <path d="M 258.048 389.088 
+Q 258.048 394.128 258.048 398.161769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 259.848 394.561769 
+L 258.048 398.161769 
+L 256.248 394.561769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(53.974438 421.178928)">Print on terminal and</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(58.306984 429.480916)">save in alerts table</text>
+   </g>
+   <g id="patch_43">
+    <path d="M 197.568 423.36 
+Q 173.376 423.36 150.190231 423.36 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 153.790231 425.16 
+L 150.190231 423.36 
+L 153.790231 421.56 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <g id="patch_44">
+     <path d="M 163.65525 420.938725 
+L 175.03275 420.938725 
+L 175.03275 412.072475 
+L 163.65525 412.072475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="169.344" y="418.427475" transform="rotate(-0 169.344 418.427475)">No</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.6px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="354.816" y="416.9088" transform="rotate(-0 354.816 416.9088)">Yes: count only</text>
+   </g>
+   <g id="patch_45">
+    <path d="M 201.6 475.776 
+Q 201.6 482.832 201.6 488.881769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 203.4 485.281769 
+L 201.6 488.881769 
+L 199.8 485.281769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(111.435 500.662525)">If the sender IP is new and inside the lab subnet, save its</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(109.66375 508.762025)">IP and MAC in the devices table; wait for the next packet</text>
+   </g>
+   <g id="text_36">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="201.6" y="524.16" transform="rotate(-0 201.6 524.16)">Other IPv4 packets, such as ping, skip both detectors and go directly to the last step.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe8943c8301">
+   <rect x="0" y="0" width="403.2" height="547.2"/>
+  </clipPath>
+ </defs>
+</svg>

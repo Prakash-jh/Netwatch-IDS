@@ -1,0 +1,51 @@
+Case TC-02 - attack starts at 2026-12-04 15:17:06.013 (write this down for ST-01)
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-04 15:17 IST
+Initiating ARP Ping Scan at 15:17
+Scanning 192.168.56.30 [1 port]
+Completed ARP Ping Scan at 15:17, 0.06s elapsed (1 total hosts)
+Initiating SYN Stealth Scan at 15:17
+Scanning 192.168.56.30 [1000 ports]
+Discovered open port 80/tcp on 192.168.56.30
+Discovered open port 8080/tcp on 192.168.56.30
+Discovered open port 9000/tcp on 192.168.56.30
+Completed SYN Stealth Scan at 15:17, 0.04s elapsed (1000 total ports)
+Nmap scan report for 192.168.56.30
+Host is up (0.0000090s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+80/tcp   open  http
+8080/tcp open  http-proxy
+9000/tcp open  cslistener
+MAC Address: 08:00:27:00:00:30 (Oracle VirtualBox virtual NIC)
+
+Read data files from: /usr/bin/../share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 0.23 seconds
+           Raw packets sent: 1001 (44.028KB) | Rcvd: 1001 (40.040KB)
+Case TC-02 - attack finished at 15:17:06.276
+Case TC-04 - attack starts at 2026-12-04 15:17:06.303 (write this down for ST-01)
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:3a:9c:11
+Cleaning up and re-arping targets...
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:0:0:1
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:0:0:1
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:0:0:1
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:0:0:1
+8:0:27:3a:9c:11 8:0:27:0:0:30 0806 42: arp reply 192.168.56.1 is-at 8:0:27:0:0:1
+Case TC-04 - attack finished at 15:17:26.335
+Case BOGUS - attack starts at 2026-12-04 15:17:26.359 (write this down for ST-01)
+Unknown case 'BOGUS'
+Cases:
+  TC-02   nmap SYN scan            TC-02A  nmap TCP connect scan
+  TC-02B  nmap FIN scan            TC-02C  nmap NULL scan
+  TC-02D  nmap Xmas scan           TC-03   nmap UDP scan (stopped after 90 s)
+  TC-04   arpspoof: pretend to be the router (15 s)
+  TC-05   arpspoof: pretend to be the victim (15 s)
+  ST-02   arpspoof: pretend to be the router for 150 s (expect 3 alerts)
+  ST-04   arpspoof for 40 s - start the IDS on the IDS VM WHILE this runs
+Environment: IFACE=eth0 (lab adapter)

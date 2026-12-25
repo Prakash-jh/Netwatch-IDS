@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="194.4pt" viewBox="0 0 396 194.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:18:40.309038</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 194.4 
+L 396 194.4 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 55.44 182.52 
+L 332.64 182.52 
+L 332.64 11.88 
+L 55.44 11.88 
+z
+" clip-path="url(#p050139b598)" style="fill: #fbfbfb; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.128 103.32 
+L 44.352 103.32 
+Q 47.52 103.32 47.52 100.152 
+L 47.52 58.968 
+Q 47.52 55.8 44.352 55.8 
+L 7.128 55.8 
+Q 3.96 55.8 3.96 58.968 
+L 3.96 100.152 
+Q 3.96 103.32 7.128 103.32 
+z
+" clip-path="url(#p050139b598)" style="fill: #f3f3f3; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 66.528 103.32 
+L 194.832 103.32 
+Q 198 103.32 198 100.152 
+L 198 58.968 
+Q 198 55.8 194.832 55.8 
+L 66.528 55.8 
+Q 63.36 55.8 63.36 58.968 
+L 63.36 100.152 
+Q 63.36 103.32 66.528 103.32 
+z
+" clip-path="url(#p050139b598)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 66.528 168.66 
+L 194.832 168.66 
+Q 198 168.66 198 165.492 
+L 198 136.188 
+Q 198 133.02 194.832 133.02 
+L 66.528 133.02 
+Q 63.36 133.02 63.36 136.188 
+L 63.36 165.492 
+Q 63.36 168.66 66.528 168.66 
+z
+" clip-path="url(#p050139b598)" style="fill: #e4f4ee; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 248.688 138.96 
+L 321.552 138.96 
+Q 324.72 138.96 324.72 135.792 
+L 324.72 86.688 
+Q 324.72 83.52 321.552 83.52 
+L 248.688 83.52 
+Q 245.52 83.52 245.52 86.688 
+L 245.52 135.792 
+Q 245.52 138.96 248.688 138.96 
+z
+" clip-path="url(#p050139b598)" style="fill: #fdf3dc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 347.688 170.64 
+L 388.872 170.64 
+Q 392.04 170.64 392.04 167.472 
+L 392.04 134.208 
+Q 392.04 131.04 388.872 131.04 
+L 347.688 131.04 
+Q 344.52 131.04 344.52 134.208 
+L 344.52 167.472 
+Q 344.52 170.64 347.688 170.64 
+z
+" clip-path="url(#p050139b598)" style="fill: #f3f3f3; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="194.04" y="21.78" transform="rotate(-0 194.04 21.78)">NetWatch IDS process (python app.py)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(19.132578 77.299133)">Lab</text>
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(13.234375 85.904852)">adapter</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(105.54457 77.299133)">Capture thread</text>
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(79.284219 85.904852)">reader, detectors, alert module</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(87.838008 148.579133)">Main and request threads</text>
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(101.881602 157.184852)">Flask web server</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(266.788516 100.756941)">SQLite file</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(258.290625 109.058928)">WAL mode, one</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(260.871703 117.360916)">connection per</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #191919" transform="translate(274.875766 125.662903)">thread</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(360.596797 148.579133)">Web</text>
+    <text style="font-size: 8.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(354.589687 157.184852)">browser</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 47.52 79.56 
+Q 55.44 79.56 62.353769 79.56 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 58.753769 77.76 
+L 62.353769 79.56 
+L 58.753769 81.36 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 198 79.56 
+Q 221.76 87.48 244.565406 95.081802 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 241.719356 92.235752 
+L 244.565406 95.081802 
+L 240.580936 95.651012 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_10">
+     <path d="M 212.74125 81.221125 
+L 230.77875 81.221125 
+L 230.77875 72.354875 
+L 212.74125 72.354875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="221.76" y="78.709875" transform="rotate(-0 221.76 78.709875)">write</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 245.52 127.08 
+Q 221.76 135.99 198.942163 144.546689 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 202.94497 144.968037 
+L 198.942163 144.546689 
+L 201.680926 141.597252 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_12">
+     <path d="M 218.036875 128.345125 
+L 233.403125 128.345125 
+L 233.403125 119.478875 
+L 218.036875 119.478875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="225.72" y="125.833875" transform="rotate(-0 225.72 125.833875)">read</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 199.006231 160.74 
+Q 271.26 160.74 343.513769 160.74 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 202.606231 162.54 
+L 199.006231 160.74 
+L 202.606231 158.94 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 339.913769 158.94 
+L 343.513769 160.74 
+L 339.913769 162.54 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_14">
+     <path d="M 238.7725 175.073125 
+L 307.7075 175.073125 
+L 307.7075 166.206875 
+L 238.7725 166.206875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="273.24" y="172.561875" transform="rotate(-0 273.24 172.561875)">http://127.0.0.1:5000</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p050139b598">
+   <rect x="0" y="0" width="396" height="194.4"/>
+  </clipPath>
+ </defs>
+</svg>

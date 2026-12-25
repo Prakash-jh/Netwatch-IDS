@@ -1,0 +1,8 @@
+2026-12-04 15:12:57.865 INFO netwatch.capture: Capturing on interface eth0 (filter: arp or (ip and not tcp) or (tcp and tcp[tcpflags] & (tcp-ack|tcp-rst) == 0), buffer: 32768 KB)
+2026-12-04 15:12:58.635 INFO netwatch.engine: New device: 192.168.56.1 (08:00:27:00:00:01)
+2026-12-04 15:12:58.640 INFO netwatch.engine: New device: 192.168.56.20 (08:00:27:3a:9c:11)
+2026-12-04 15:12:58.645 INFO netwatch.engine: New device: 192.168.56.30 (08:00:27:00:00:30)
+2026-12-04 15:12:59.682 INFO netwatch.alerts: Alert #1 recorded: Critical ARP Spoofing | first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.005 s
+2026-12-04 15:13:59.707 INFO netwatch.alerts: Alert #2 recorded: Critical ARP Spoofing | first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.005 s
+2026-12-04 15:14:59.730 INFO netwatch.alerts: Alert #3 recorded: Critical ARP Spoofing | first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.004 s
+2026-12-04 15:15:36.734 INFO netwatch.capture: Capture stopped

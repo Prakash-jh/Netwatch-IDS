@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="180pt" viewBox="0 0 396 180" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:18:39.640151</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 180 
+L 396 180 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.96 92.88 
+L 75.24 92.88 
+L 75.24 45.36 
+L 3.96 45.36 
+z
+" clip-path="url(#pd0956252c4)" style="fill: #f3f3f3; stroke: #444444; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 320.76 92.88 
+L 392.04 92.88 
+L 392.04 45.36 
+L 320.76 45.36 
+z
+" clip-path="url(#pd0956252c4)" style="fill: #f3f3f3; stroke: #444444; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 198 106.74 
+C 211.652656 106.74 224.747972 102.776119 234.401857 95.721357 
+C 244.055742 88.666595 249.48 79.096941 249.48 69.12 
+C 249.48 59.143059 244.055742 49.573405 234.401857 42.518643 
+C 224.747972 35.463881 211.652656 31.5 198 31.5 
+C 184.347344 31.5 171.252028 35.463881 161.598143 42.518643 
+C 151.944258 49.573405 146.52 59.143059 146.52 69.12 
+C 146.52 79.096941 151.944258 88.666595 161.598143 95.721357 
+C 171.252028 102.776119 184.347344 106.74 198 106.74 
+z
+" clip-path="url(#pd0956252c4)" style="fill: #e6f0fc; stroke: #444444; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 134.64 144.36 
+L 261.36 144.36 
+" clip-path="url(#pd0956252c4)" style="fill: none; stroke: #444444; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 134.64 172.08 
+L 261.36 172.08 
+" clip-path="url(#pd0956252c4)" style="fill: none; stroke: #444444; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 162.36 172.08 
+L 162.36 144.36 
+" clip-path="url(#pd0956252c4)" style="fill: none; stroke: #444444; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 134.64 172.08 
+L 134.64 144.36 
+" clip-path="url(#pd0956252c4)" style="fill: none; stroke: #444444; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Times New Roman'; fill: #191919" transform="translate(20.602266 66.569906)">Monitored</text>
+    <text style="font-size: 9px; font-family: 'Times New Roman'; fill: #191919" transform="translate(24.854063 75.994312)">network</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="356.4" y="71.282109" transform="rotate(-0 356.4 71.282109)">Administrator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(195.625 66.458812)">0</text>
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman'; fill: #191919" transform="translate(168.575977 76.039859)">NetWatch IDS</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="148.5" y="160.382109" transform="rotate(-0 148.5 160.382109)">D1</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="209.88" y="160.382109" transform="rotate(-0 209.88 160.382109)">SQLite database</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 75.24 69.12 
+Q 110.88 69.12 145.513769 69.12 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 141.913769 67.32 
+L 145.513769 69.12 
+L 141.913769 70.92 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_6">
+     <path d="M 84.648125 61.673125 
+L 137.111875 61.673125 
+L 137.111875 52.806875 
+L 84.648125 52.806875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="110.88" y="59.161875" transform="rotate(-0 110.88 59.161875)">Ethernet frames</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 320.76 57.24 
+Q 283.14 57.24 246.526231 57.24 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 250.126231 59.04 
+L 246.526231 57.24 
+L 250.126231 55.44 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_8">
+     <path d="M 270.116875 50.592625 
+L 296.163125 50.592625 
+L 296.163125 41.711375 
+L 270.116875 41.711375 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="283.14" y="48.066375" transform="rotate(-0 283.14 48.066375)">settings</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 245.52 81 
+Q 283.14 81 319.753769 81 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 316.153769 79.2 
+L 319.753769 81 
+L 316.153769 82.8 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_10">
+     <path d="M 261.565625 105.837125 
+L 304.714375 105.837125 
+L 304.714375 89.426875 
+L 261.565625 89.426875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(262.365625 95.781875)">alerts, status,</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(266.81125 103.325875)">device list</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 182.16 105.552 
+Q 182.16 124.956 182.16 143.353769 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 183.96 139.753769 
+L 182.16 143.353769 
+L 180.36 139.753769 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_12">
+     <path d="M 143.625 132.765125 
+L 169.215 132.765125 
+L 169.215 116.354875 
+L 143.625 116.354875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(146.7575 122.709875)">alerts,</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(144.425 130.253875)">devices</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 213.84 144.36 
+Q 213.84 124.956 213.84 106.558231 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 212.04 110.158231 
+L 213.84 106.558231 
+L 215.64 110.158231 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <g id="patch_14">
+     <path d="M 224.465625 132.772625 
+L 274.494375 132.772625 
+L 274.494375 116.362375 
+L 224.465625 116.362375 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(225.265625 122.702375)">saved baseline,</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(230.263125 130.246375)">alert history</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd0956252c4">
+   <rect x="0" y="0" width="396" height="180"/>
+  </clipPath>
+ </defs>
+</svg>

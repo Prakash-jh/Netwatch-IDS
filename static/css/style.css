@@ -1,0 +1,168 @@
+/* NetWatch IDS dashboard - dark monitoring theme.
+   Few colours: neutral greys for everything, plus three fixed severity colours
+   (always shown together with a text label and an icon, never colour alone). */
+
+:root {
+  --page: #0b0b0b;
+  --surface: #191919;
+  --surface-2: #202020;
+  --line: #303030;
+  --line-strong: #474747;
+  --ink: #efefef;
+  --ink-2: #9c9c9c;
+  --good: #0aac23;
+  --critical: #dc3c3d;   /* Critical: ARP spoofing of the gateway */
+  --high: #f18a59;       /* High: port scan */
+  --medium: #fbb315;     /* Medium: ARP spoofing of another device */
+  --off: #9c9c9c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+h1, h2, p { margin: 0; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 28px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark { font-size: 26px; color: var(--ink-2); }
+h1 { font-size: 20px; font-weight: 600; letter-spacing: 0.2px; }
+.subtitle { color: var(--ink-2); font-size: 13px; }
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface-2);
+}
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--off); }
+.status-on .status-dot { background: var(--good); }
+.status-text { font-weight: 600; }
+.status-detail { color: var(--ink-2); font-size: 13px; }
+
+main { padding: 22px 28px; max-width: 1400px; margin: 0 auto; }
+
+/* ---------- status strip ---------- */
+.status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin-bottom: 18px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.status-strip .k { margin-right: 6px; }
+.status-strip .v { color: var(--ink); }
+
+/* ---------- metric cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+.card-label { font-size: 13px; font-weight: 500; color: var(--ink-2); }
+.card-value { font-size: 36px; font-weight: 600; margin: 6px 0 4px; }
+.card-foot { font-size: 12px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 4px 12px; }
+
+/* inline severity counts: the icon carries the colour, the word carries the meaning */
+.ico-critical { color: var(--critical); }
+.ico-high { color: var(--high); }
+.ico-medium { color: var(--medium); }
+
+/* ---------- panels and tables ---------- */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 22px;
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.panel-head h2 { font-size: 16px; font-weight: 600; }
+.panel-note { font-size: 12px; color: var(--ink-2); }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-2);
+  padding: 9px 18px;
+  border-bottom: 1px solid var(--line-strong);
+  white-space: nowrap;
+}
+td { padding: 9px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: var(--surface-2); }
+
+.num { font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; }
+.muted { color: var(--ink-2); }
+.details { color: var(--ink-2); min-width: 280px; }
+
+/* severity badges: icon + label + colour */
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.sev-critical-bg { background: var(--critical); color: #ffffff; }
+.sev-high-bg { background: var(--high); color: #0b0b0b; }
+.sev-medium-bg { background: var(--medium); color: #0b0b0b; }
+
+.tag {
+  display: inline-block;
+  padding: 1px 8px;
+  margin-right: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.empty { padding: 22px 18px; color: var(--ink-2); }
+
+footer { padding: 4px 28px 24px; color: var(--ink-2); font-size: 12px; text-align: center; }
+
+@media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main, .topbar { padding-left: 16px; padding-right: 16px; }
+}

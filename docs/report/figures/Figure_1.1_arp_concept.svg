@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="216pt" viewBox="0 0 396 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:18:38.965904</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 396 216 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.128 75.42 
+L 72.072 75.42 
+Q 75.24 75.42 75.24 72.252 
+L 75.24 42.948 
+Q 75.24 39.78 72.072 39.78 
+L 7.128 39.78 
+Q 3.96 39.78 3.96 42.948 
+L 3.96 72.252 
+Q 3.96 75.42 7.128 75.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #e4f4ee; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 118.008 75.42 
+L 182.952 75.42 
+Q 186.12 75.42 186.12 72.252 
+L 186.12 42.948 
+Q 186.12 39.78 182.952 39.78 
+L 118.008 39.78 
+Q 114.84 39.78 114.84 42.948 
+L 114.84 72.252 
+Q 114.84 75.42 118.008 75.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 58.608 174.42 
+L 131.472 174.42 
+Q 134.64 174.42 134.64 171.252 
+L 134.64 141.948 
+Q 134.64 138.78 131.472 138.78 
+L 58.608 138.78 
+Q 55.44 138.78 55.44 141.948 
+L 55.44 171.252 
+Q 55.44 174.42 58.608 174.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #fbe5e4; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 209.088 75.42 
+L 274.032 75.42 
+Q 277.2 75.42 277.2 72.252 
+L 277.2 42.948 
+Q 277.2 39.78 274.032 39.78 
+L 209.088 39.78 
+Q 205.92 39.78 205.92 42.948 
+L 205.92 72.252 
+Q 205.92 75.42 209.088 75.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #e4f4ee; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 319.968 75.42 
+L 384.912 75.42 
+Q 388.08 75.42 388.08 72.252 
+L 388.08 42.948 
+Q 388.08 39.78 384.912 39.78 
+L 319.968 39.78 
+Q 316.8 39.78 316.8 42.948 
+L 316.8 72.252 
+Q 316.8 75.42 319.968 75.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #e6f0fc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 260.568 174.42 
+L 333.432 174.42 
+Q 336.6 174.42 336.6 171.252 
+L 336.6 141.948 
+Q 336.6 138.78 333.432 138.78 
+L 260.568 138.78 
+Q 257.4 138.78 257.4 141.948 
+L 257.4 171.252 
+Q 257.4 174.42 260.568 174.42 
+z
+" clip-path="url(#p981ab6e548)" style="fill: #fbe5e4; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 297 138.78 
+L 297 97.2 
+" clip-path="url(#p981ab6e548)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #dc3c3d; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 196.02 208.08 
+L 196.02 10.08 
+" clip-path="url(#p981ab6e548)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="95.04" y="16.02" transform="rotate(-0 95.04 16.02)">(a) Normal delivery</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(28.730625 55.472125)">Victim</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(16.6 63.571625)">192.168.56.30</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(136.264375 55.457125)">Gateway</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(129.48 63.571625)">192.168.56.1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(81.27 154.472125)">Attacker</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(72.04 162.571625)">192.168.56.20</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="297" y="16.02" transform="rotate(-0 297 16.02)">(b) After forged ARP replies</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(230.690625 55.472125)">Victim</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(218.56 63.571625)">192.168.56.30</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(338.224375 55.457125)">Gateway</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(331.44 63.571625)">192.168.56.1</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(283.23 154.472125)">Attacker</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(274 162.571625)">192.168.56.20</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 76.246231 57.6 
+Q 95.04 57.6 113.833769 57.6 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 79.846231 59.4 
+L 76.246231 57.6 
+L 79.846231 55.8 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 110.233769 55.8 
+L 113.833769 57.6 
+L 110.233769 59.4 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_9">
+     <path d="M 84.540625 48.965125 
+L 105.539375 48.965125 
+L 105.539375 40.098875 
+L 84.540625 40.098875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #191919" x="95.04" y="46.453875" transform="rotate(-0 95.04 46.453875)">traffic</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(62.268125 187.82275)">Victim's ARP cache:</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(42.321875 196.2)">192.168.56.1 → gateway's MAC</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 241.56 75.42 
+Q 259.38 107.1 276.706684 137.902994 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 276.51058 133.882852 
+L 276.706684 137.902994 
+L 273.372908 135.647792 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_11">
+     <path d="M 220.81125 123.225125 
+L 254.38875 123.225125 
+L 254.38875 106.814875 
+L 220.81125 106.814875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(221.61125 113.169875)">redirected</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(227.900625 120.713875)">traffic</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 316.8 138.78 
+Q 334.62 107.1 351.946684 76.297006 
+" style="fill: none; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 348.612908 78.552208 
+L 351.946684 76.297006 
+L 351.75058 80.317148 
+z
+" style="fill: #444444; stroke: #444444; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <g id="patch_13">
+     <path d="M 343.124375 123.225125 
+L 377.595625 123.225125 
+L 377.595625 106.814875 
+L 343.124375 106.814875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(343.924375 113.169875)">forwarded</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(344.586875 120.713875)">(optional)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 297 97.2 
+Q 274.23 86.31 252.367755 75.854144 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #dc3c3d; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 254.838818 79.031225 
+L 252.367755 75.854144 
+L 256.392058 75.783542 
+z
+" style="fill: #dc3c3d; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #dc3c3d; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #a82a2b" transform="translate(294.550625 82.86775)">forged</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #a82a2b" transform="translate(296.70125 91.26)">reply</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(264.228125 187.82275)">Victim's ARP cache:</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #191919" transform="translate(244.951875 196.2)">192.168.56.1 → attacker's MAC</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p981ab6e548">
+   <rect x="0" y="0" width="396" height="216"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,12 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:09:55.437857 08:00:27:3a:9c:11 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 192.168.56.30 (ff:ff:ff:ff:ff:ff) tell 192.168.56.20, length 28
+15:09:55.437862 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype ARP (0x0806), length 42: Reply 192.168.56.30 is-at 08:00:27:00:00:30, length 28
+15:09:56.438198 08:00:27:3a:9c:11 > 08:00:27:00:00:30, ethertype ARP (0x0806), length 42: Request who-has 192.168.56.30 (08:00:27:00:00:30) tell 192.168.56.20, length 28
+15:09:56.438215 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype ARP (0x0806), length 42: Reply 192.168.56.30 is-at 08:00:27:00:00:30, length 28
+15:09:57.437943 08:00:27:3a:9c:11 > 08:00:27:00:00:30, ethertype ARP (0x0806), length 42: Request who-has 192.168.56.30 (08:00:27:00:00:30) tell 192.168.56.20, length 28
+15:09:57.437946 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype ARP (0x0806), length 42: Reply 192.168.56.30 is-at 08:00:27:00:00:30, length 28
+
+6 packets captured
+6 packets received by filter
+0 packets dropped by kernel

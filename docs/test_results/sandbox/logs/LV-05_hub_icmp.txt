@@ -1,0 +1,12 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:09:49.379987 08:00:27:3a:9c:11 > 08:00:27:00:00:30, ethertype IPv4 (0x0800), length 98: 192.168.56.20 > 192.168.56.30: ICMP echo request, id 81, seq 1, length 64
+15:09:49.380000 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype IPv4 (0x0800), length 98: 192.168.56.30 > 192.168.56.20: ICMP echo reply, id 81, seq 1, length 64
+15:09:49.892442 08:00:27:3a:9c:11 > 08:00:27:00:00:30, ethertype IPv4 (0x0800), length 98: 192.168.56.20 > 192.168.56.30: ICMP echo request, id 81, seq 2, length 64
+15:09:49.892459 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype IPv4 (0x0800), length 98: 192.168.56.30 > 192.168.56.20: ICMP echo reply, id 81, seq 2, length 64
+15:09:50.404419 08:00:27:3a:9c:11 > 08:00:27:00:00:30, ethertype IPv4 (0x0800), length 98: 192.168.56.20 > 192.168.56.30: ICMP echo request, id 81, seq 3, length 64
+15:09:50.404437 08:00:27:00:00:30 > 08:00:27:3a:9c:11, ethertype IPv4 (0x0800), length 98: 192.168.56.30 > 192.168.56.20: ICMP echo reply, id 81, seq 3, length 64
+
+6 packets captured
+6 packets received by filter
+0 packets dropped by kernel

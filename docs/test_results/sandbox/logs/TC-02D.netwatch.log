@@ -1,0 +1,6 @@
+2026-12-04 15:10:29.095 INFO netwatch.capture: Capturing on interface eth0 (filter: arp or (ip and not tcp) or (tcp and tcp[tcpflags] & (tcp-ack|tcp-rst) == 0), buffer: 32768 KB)
+2026-12-04 15:10:29.229 INFO netwatch.engine: New device: 192.168.56.1 (08:00:27:00:00:01)
+2026-12-04 15:10:29.236 INFO netwatch.engine: New device: 192.168.56.20 (08:00:27:3a:9c:11)
+2026-12-04 15:10:29.244 INFO netwatch.engine: New device: 192.168.56.30 (08:00:27:00:00:30)
+2026-12-04 15:10:30.985 INFO netwatch.alerts: Alert #1 recorded: High Port Scan | first attack packet -> trigger packet: 0.002 s | trigger packet -> alert saved: 0.012 s
+2026-12-04 15:10:34.330 INFO netwatch.capture: Capture stopped

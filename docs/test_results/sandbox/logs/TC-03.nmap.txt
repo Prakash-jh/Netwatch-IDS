@@ -1,0 +1,13 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-04 15:10 IST
+Initiating ARP Ping Scan at 15:10
+Scanning 192.168.56.30 [1 port]
+Completed ARP Ping Scan at 15:10, 0.04s elapsed (1 total hosts)
+Initiating UDP Scan at 15:10
+Scanning 192.168.56.30 [1000 ports]
+Increasing send delay for 192.168.56.30 from 0 to 50 due to max_successful_tryno increase to 4
+Increasing send delay for 192.168.56.30 from 50 to 100 due to 11 out of 11 dropped probes since last increase.
+Increasing send delay for 192.168.56.30 from 100 to 200 due to 11 out of 11 dropped probes since last increase.
+UDP Scan Timing: About 9.05% done; ETC: 15:16 (0:05:12 remaining)
+Increasing send delay for 192.168.56.30 from 200 to 400 due to 11 out of 11 dropped probes since last increase.
+Increasing send delay for 192.168.56.30 from 400 to 800 due to 11 out of 11 dropped probes since last increase.
+UDP Scan Timing: About 12.65% done; ETC: 15:18 (0:07:01 remaining)

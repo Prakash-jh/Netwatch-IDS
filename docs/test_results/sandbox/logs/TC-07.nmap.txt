@@ -1,0 +1,22 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-04 15:16 IST
+Initiating ARP Ping Scan at 15:16
+Scanning 192.168.56.30 [1 port]
+Completed ARP Ping Scan at 15:16, 0.07s elapsed (1 total hosts)
+Initiating SYN Stealth Scan at 15:16
+Scanning 192.168.56.30 [1000 ports]
+Discovered open port 8080/tcp on 192.168.56.30
+Discovered open port 80/tcp on 192.168.56.30
+Discovered open port 9000/tcp on 192.168.56.30
+Completed SYN Stealth Scan at 15:16, 0.04s elapsed (1000 total ports)
+Nmap scan report for 192.168.56.30
+Host is up (0.0000090s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+80/tcp   open  http
+8080/tcp open  http-proxy
+9000/tcp open  cslistener
+MAC Address: 08:00:27:00:00:30 (Oracle VirtualBox virtual NIC)
+
+Read data files from: /usr/bin/../share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 0.22 seconds
+           Raw packets sent: 1001 (44.028KB) | Rcvd: 1001 (40.040KB)

@@ -1,0 +1,7 @@
+2 alert(s)
+alert_id=1 | alert_time=2026-12-04 15:17:06 | alert_type=Port Scan | level=High | attacker_ip=192.168.56.20 | attacker_mac=08:00:27:3a:9c:11 | target_ip=192.168.56.30 | details=21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30
+alert_id=2 | alert_time=2026-12-04 15:17:06 | alert_type=ARP Spoofing | level=Critical | attacker_ip=192.168.56.20 | attacker_mac=08:00:27:3a:9c:11 | target_ip=192.168.56.1 | details=MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30
+
+2026-12-04 15:17:06.185 INFO netwatch.alerts: Alert #1 recorded: High Port Scan | first attack packet -> trigger packet: 0.001 s | trigger packet -> alert saved: 0.010 s
+2026-12-04 15:17:06.455 INFO netwatch.alerts: Alert #2 recorded: Critical ARP Spoofing | first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.112 s
+Evidence saved in docs/test_results/vbox/LAB-SCRIPTS

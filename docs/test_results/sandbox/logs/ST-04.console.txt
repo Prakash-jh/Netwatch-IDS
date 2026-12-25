@@ -1,0 +1,20 @@
+======================================================================
+ NetWatch IDS - Network Intrusion Detection System
+======================================================================
+ Mode            : live capture on eth0
+ Port scan rule  : more than 20 ports in 10 s -> High
+ ARP rule        : MAC change -> Critical (gateway 192.168.56.1) / Medium (others)
+ Gateway MAC     : 08:00:27:00:00:01
+ Trusted devices : 0
+ Known devices   : 0 (loaded from database)
+ Database        : /tmp/run/ST-04.db
+ Dashboard       : http://127.0.0.1:5000
+======================================================================
+15:15:41 INFO Capturing on interface eth0 (filter: arp or (ip and not tcp) or (tcp and tcp[tcpflags] & (tcp-ack|tcp-rst) == 0), buffer: 32768 KB)
+ * Serving Flask app 'dashboard.routes'
+ * Debug mode: off
+[CRITICAL] 2026-12-04 15:15:42 ARP Spoofing | attacker Unknown (08:00:27:3a:9c:11) -> target 192.168.56.1 | MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30
+15:16:01 INFO New device: 192.168.56.1 (08:00:27:00:00:01)
+15:16:09 INFO Capture stopped
+
+Stopped. Packets captured: 15, alerts recorded: 1, repeats suppressed: 9.

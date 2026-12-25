@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+study/venv/
+.pytest_cache/
+
+# Runtime data (created when NetWatch IDS runs)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+logs/*.log*
+
+# Large test recording (30 minutes of traffic); its results are in RESULTS.md
+docs/test_results/sandbox/pcaps/TC-06.pcap

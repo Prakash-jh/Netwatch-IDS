@@ -1,0 +1,8 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:09:46.377535 08:00:27:00:00:01 > 08:00:27:00:00:30, ethertype IPv4 (0x0800), length 100: 192.168.56.1 > 192.168.56.30: ICMP net 192.168.65.7 unreachable, length 66
+15:09:46.377552 08:00:27:00:00:01 > 08:00:27:00:00:30, ethertype IPv4 (0x0800), length 100: 192.168.56.1 > 192.168.56.30: ICMP net 192.168.65.7 unreachable, length 66
+
+2 packets captured
+2 packets received by filter
+0 packets dropped by kernel

@@ -1,0 +1,24 @@
+======================================================================
+ NetWatch IDS - Network Intrusion Detection System
+======================================================================
+ Mode            : live capture on eth0
+ Port scan rule  : more than 20 ports in 10 s -> High
+ ARP rule        : MAC change -> Critical (gateway 192.168.56.1) / Medium (others)
+ Gateway MAC     : 08:00:27:00:00:01 (this IDS machine - detected automatically)
+ Trusted devices : 0
+ Known devices   : 0 (loaded from database)
+ Database        : /tmp/run/TC-08.db
+ Dashboard       : http://127.0.0.1:5000
+======================================================================
+15:16:33 INFO Capturing on interface eth0 (filter: arp or (ip and not tcp) or (tcp and tcp[tcpflags] & (tcp-ack|tcp-rst) == 0), buffer: 32768 KB)
+ * Serving Flask app 'dashboard.routes'
+ * Debug mode: off
+15:16:34 INFO New device: 192.168.56.1 (08:00:27:00:00:01)
+15:16:34 INFO New device: 192.168.56.20 (08:00:27:3a:9c:11)
+15:16:34 INFO New device: 192.168.56.30 (08:00:27:00:00:30)
+[HIGH] 2026-12-04 15:16:35 Port Scan | attacker 192.168.56.20 (08:00:27:3a:9c:11) -> target 192.168.56.30 | 21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30
+[CRITICAL] 2026-12-04 15:16:35 ARP Spoofing | attacker 192.168.56.20 (08:00:27:3a:9c:11) -> target 192.168.56.1 | MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30
+[MEDIUM] 2026-12-04 15:16:48 ARP Spoofing | attacker 192.168.56.20 (08:00:27:3a:9c:11) -> target 192.168.56.30 | MAC address of 192.168.56.30 changed from 08:00:27:00:00:30 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.1
+15:17:03 INFO Capture stopped
+
+Stopped. Packets captured: 1026, alerts recorded: 3, repeats suppressed: 985.

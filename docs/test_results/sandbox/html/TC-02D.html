@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Automatic refresh (synopsis 8.6): the browser reloads the page every few seconds. -->
+  <meta http-equiv="refresh" content="2">
+  <title>NetWatch IDS - Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">&#9673;</span>
+      <div>
+        <h1>NetWatch IDS</h1>
+        <p class="subtitle">Network Intrusion Detection System &middot; Port scans and ARP spoofing</p>
+      </div>
+    </div>
+    <div class="status status-on" role="status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">Monitoring</span>
+      <span class="status-detail">Live capture on eth0</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="status-strip" aria-label="System status">
+      <div><span class="k">Packets captured</span><span class="v num">1,015</span></div>
+      <div><span class="k">Last packet</span><span class="v num">04-12-2026 15:10:32</span></div>
+      <div><span class="k">Running since</span><span class="v num">04-12-2026 15:10:29</span></div>
+      <div><span class="k">Repeats suppressed</span><span class="v num">982</span></div>
+      <div><span class="k">Page updated</span><span class="v num">04-12-2026 15:10:34 &middot; every 2 s</span></div>
+    </section>
+
+    <section class="cards" aria-label="Alert summary">
+      <article class="card">
+        <h2 class="card-label">Total alerts</h2>
+        <p class="card-value">1</p>
+        <p class="card-foot">
+          <span><span class="ico ico-critical" aria-hidden="true">&#9650;</span> 0 critical</span>
+          <span><span class="ico ico-high" aria-hidden="true">&#9679;</span> 1 high</span>
+          <span><span class="ico ico-medium" aria-hidden="true">&#9632;</span> 0 medium</span>
+        </p>
+      </article>
+      <article class="card">
+        <h2 class="card-label">Port scan alerts</h2>
+        <p class="card-value">1</p>
+        <p class="card-foot">More than 20 ports in 10 seconds</p>
+      </article>
+      <article class="card">
+        <h2 class="card-label">ARP spoofing alerts</h2>
+        <p class="card-value">0</p>
+        <p class="card-foot">MAC address of a known IP changed</p>
+      </article>
+      <article class="card">
+        <h2 class="card-label">Devices detected</h2>
+        <p class="card-value">3</p>
+        <p class="card-foot">Seen on the lab network</p>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="alerts-title">
+      <div class="panel-head">
+        <h2 id="alerts-title">Recent security alerts</h2>
+        <span class="panel-note">Newest first &middot; latest 50</span>
+      </div>
+      
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>Time</th><th>Type</th><th>Level</th>
+              <th>Attacker IP</th><th>Attacker MAC</th><th>Target IP</th><th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="num muted">1</td>
+              <td class="num nowrap">04-12-2026 15:10:30</td>
+              <td class="nowrap">Port Scan</td>
+              <td>
+                <span class="badge sev-high-bg">&#9679; High</span>
+                
+              </td>
+              <td class="num">192.168.56.20</td>
+              <td class="num">08:00:27:3a:9c:11</td>
+              <td class="num">192.168.56.30</td>
+              <td class="details">21 different ports contacted in 10 seconds (Xmas probes); 21 ports on target 192.168.56.30</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      
+    </section>
+
+    <section class="panel" aria-labelledby="devices-title">
+      <div class="panel-head">
+        <h2 id="devices-title">Network devices</h2>
+        <span class="panel-note">First MAC address seen for each IP (used to detect ARP spoofing)</span>
+      </div>
+      
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>IP address</th><th>MAC address</th><th>First seen</th><th>Role</th></tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="num">192.168.56.1</td>
+              <td class="num">08:00:27:00:00:01</td>
+              <td class="num nowrap">04-12-2026 15:10:29</td>
+              <td>
+                <span class="tag">Gateway</span>
+                
+                
+              </td>
+            </tr>
+            
+            <tr>
+              <td class="num">192.168.56.20</td>
+              <td class="num">08:00:27:3a:9c:11</td>
+              <td class="num nowrap">04-12-2026 15:10:29</td>
+              <td>
+                
+                
+                <span class="muted">Device</span>
+              </td>
+            </tr>
+            
+            <tr>
+              <td class="num">192.168.56.30</td>
+              <td class="num">08:00:27:00:00:30</td>
+              <td class="num nowrap">04-12-2026 15:10:29</td>
+              <td>
+                
+                
+                <span class="muted">Device</span>
+              </td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer>NetWatch IDS &middot; Educational project &middot; Use only on your own isolated lab network</footer>
+</body>
+</html>

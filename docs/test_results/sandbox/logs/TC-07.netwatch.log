@@ -1,0 +1,5 @@
+2026-12-04 15:16:09.566 INFO netwatch.capture: Capturing on interface eth0 (filter: arp or (ip and not tcp) or (tcp and tcp[tcpflags] & (tcp-ack|tcp-rst) == 0), buffer: 32768 KB)
+2026-12-04 15:16:10.283 INFO netwatch.engine: New device: 192.168.56.1 (08:00:27:00:00:01)
+2026-12-04 15:16:10.288 INFO netwatch.engine: New device: 192.168.56.20 (08:00:27:3a:9c:11)
+2026-12-04 15:16:10.293 INFO netwatch.engine: New device: 192.168.56.30 (08:00:27:00:00:30)
+2026-12-04 15:16:13.629 INFO netwatch.capture: Capture stopped

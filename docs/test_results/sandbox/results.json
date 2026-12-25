@@ -1,0 +1,496 @@
+[
+  {
+    "case": "LV-01",
+    "description": "Each lab computer has a different MAC address",
+    "expected": "3 different MACs",
+    "actual": "3 different lab MACs: 08:00:27:00:00:01, 08:00:27:00:00:30, 08:00:27:3a:9c:11",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "LV-02",
+    "description": "Lab is isolated from the internet",
+    "expected": "ping 8.8.8.8 from Kali fails",
+    "actual": "ping failed (no route)",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "LV-04",
+    "description": "Control: learning switch - IDS should NOT see Kali<->Victim unicast pings",
+    "expected": "0 echo packets seen",
+    "actual": "0 echo packets seen",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "LV-05",
+    "description": "Hub mode (like VirtualBox 'Allow All') - IDS sees Kali<->Victim pings",
+    "expected": "6 echo packets (3 requests + 3 replies)",
+    "actual": "6 echo packets seen",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "LV-07",
+    "description": "IDS sees the Victim's unicast ARP replies to Kali",
+    "expected": ">= 3 replies seen",
+    "actual": "3 replies seen",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "LV-08",
+    "description": "IDS keeps up with a full-speed scan (no packet loss)",
+    "expected": "SYNs captured ~= nmap raw packets sent; 0 dropped by kernel",
+    "actual": "nmap raw packets sent: 1001; SYN probes captured: 1000; dropped by kernel: 0",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "TC-01",
+    "description": "Start NetWatch IDS; normal pings",
+    "expected": "Packets captured, 3 devices listed, no alerts",
+    "actual": "18 packets captured; devices: 192.168.56.1=08:00:27:00:00:01, 192.168.56.20=08:00:27:3a:9c:11, 192.168.56.30=08:00:27:00:00:30; alerts: 0",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "TC-02",
+    "description": "Nmap SYN scan (-sS)",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 0.20 s after scan start; details: 21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 2,011 packets in total, 1,008 of them match the IDS capture filter; NetWatch IDS analysed 1,008 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:10.380",
+          "extra": "first attack packet -> trigger packet: 0.001 s | trigger packet -> alert saved: 0.023 s",
+          "seconds_after_attack_start": 0.199
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:10",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-02A",
+    "description": "Nmap TCP connect scan (-sT)",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 0.15 s after scan start; details: 21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 2,014 packets in total, 1,008 of them match the IDS capture filter; NetWatch IDS analysed 1,008 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:14.900",
+          "extra": "first attack packet -> trigger packet: 0.001 s | trigger packet -> alert saved: 0.010 s",
+          "seconds_after_attack_start": 0.154
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:14",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (SYN probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-02B",
+    "description": "Nmap FIN scan (-sF)",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 0.18 s after scan start; details: 21 different ports contacted in 10 seconds (FIN probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 2,008 packets in total, 1,011 of them match the IDS capture filter; NetWatch IDS analysed 1,011 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:19.485",
+          "extra": "first attack packet -> trigger packet: 0.003 s | trigger packet -> alert saved: 0.010 s",
+          "seconds_after_attack_start": 0.177
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:19",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (FIN probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-02C",
+    "description": "Nmap NULL scan (-sN)",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 0.15 s after scan start; details: 21 different ports contacted in 10 seconds (NULL probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 2,008 packets in total, 1,011 of them match the IDS capture filter; NetWatch IDS analysed 1,011 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:25.201",
+          "extra": "first attack packet -> trigger packet: 0.003 s | trigger packet -> alert saved: 0.008 s",
+          "seconds_after_attack_start": 0.153
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:25",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (NULL probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-02D",
+    "description": "Nmap Xmas scan (-sX)",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 0.18 s after scan start; details: 21 different ports contacted in 10 seconds (Xmas probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 2,012 packets in total, 1,015 of them match the IDS capture filter; NetWatch IDS analysed 1,015 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:30.985",
+          "extra": "first attack packet -> trigger packet: 0.002 s | trigger packet -> alert saved: 0.012 s",
+          "seconds_after_attack_start": 0.178
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:30",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (Xmas probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-03",
+    "description": "Nmap UDP scan (-sU), default timing",
+    "expected": "Port Scan alert (High), attacker 192.168.56.20 + MAC, target 192.168.56.30, <= 10 s",
+    "actual": "1 High 'Port Scan' alert(s), 0 other alert(s); first alert 7.37 s after scan start; details: 21 different ports contacted in 10 seconds (UDP probes); 21 ports on target 192.168.56.30 [packets: tcpdump captured 616 packets in total, 616 of them match the IDS capture filter; NetWatch IDS analysed 616 (100.0%)]",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:10:43.921",
+          "extra": "first attack packet -> trigger packet: 7.112 s | trigger packet -> alert saved: 0.010 s",
+          "seconds_after_attack_start": 7.373
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:10:43",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (UDP probes); 21 ports on target 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-04",
+    "description": "arpspoof pretends to be the router",
+    "expected": ">= 1 'Critical' ARP Spoofing alert(s), target 192.168.56.1, attacker MAC 08:00:27:3a:9c:11",
+    "actual": "1 Critical alert(s), 0 other; first alert 0.04 s after attack start; attacker IP 192.168.56.20; details: MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:12:10.972",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.005 s",
+          "seconds_after_attack_start": 0.04
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:12:10",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-05",
+    "description": "arpspoof pretends to be the victim",
+    "expected": ">= 1 'Medium' ARP Spoofing alert(s), target 192.168.56.30, attacker MAC 08:00:27:3a:9c:11",
+    "actual": "1 Medium alert(s), 0 other; first alert 0.05 s after attack start; attacker IP 192.168.56.20; details: MAC address of 192.168.56.30 changed from 08:00:27:00:00:30 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.1",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:12:35.311",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.004 s",
+          "seconds_after_attack_start": 0.046
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:12:35",
+          "alert_type": "ARP Spoofing",
+          "level": "Medium",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "MAC address of 192.168.56.30 changed from 08:00:27:00:00:30 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.1"
+        }
+      ]
+    }
+  },
+  {
+    "case": "ST-02",
+    "description": "Continuous gateway spoofing for 150 s (once-per-minute rule)",
+    "expected": "exactly 3 'Critical' ARP Spoofing alert(s), target 192.168.56.1, attacker MAC 08:00:27:3a:9c:11",
+    "actual": "3 Critical alert(s), 0 other; first alert 0.05 s after attack start; attacker IP 192.168.56.20; details: MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:12:59.682",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.005 s",
+          "seconds_after_attack_start": 0.049
+        },
+        {
+          "alert_id": 2,
+          "saved_at": "2026-12-04 15:13:59.707",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.005 s",
+          "seconds_after_attack_start": 60.074
+        },
+        {
+          "alert_id": 3,
+          "saved_at": "2026-12-04 15:14:59.730",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.004 s",
+          "seconds_after_attack_start": 120.097
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:12:59",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        },
+        {
+          "alert_id": 2,
+          "alert_time": "2026-12-04 15:13:59",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        },
+        {
+          "alert_id": 3,
+          "alert_time": "2026-12-04 15:14:59",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "ST-04",
+    "description": "Spoofing started BEFORE the IDS (GATEWAY_MAC configured)",
+    "expected": ">= 1 'Critical' ARP Spoofing alert(s), target 192.168.56.1, attacker MAC 08:00:27:3a:9c:11",
+    "actual": "1 Critical alert(s), 0 other; first alert 1.00 s after attack start; attacker IP Unknown; details: MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:15:42.966",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.013 s",
+          "seconds_after_attack_start": 0.996
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:15:42",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "Unknown",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-07B",
+    "description": "Trusted device pretends to be the gateway (decision D3)",
+    "expected": ">= 1 'Critical' ARP Spoofing alert(s), target 192.168.56.1, attacker MAC 08:00:27:3a:9c:11",
+    "actual": "1 Critical alert(s), 0 other; first alert 0.03 s after attack start; attacker IP 192.168.56.20; details: MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:16:16.026",
+          "extra": "first attack packet -> trigger packet: 0.000 s | trigger packet -> alert saved: 0.004 s",
+          "seconds_after_attack_start": 0.034
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:16:16",
+          "alert_type": "ARP Spoofing",
+          "level": "Critical",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.1",
+          "details": "MAC address of 192.168.56.1 (gateway) changed from 08:00:27:00:00:01 to 08:00:27:3a:9c:11; forged ARP reply sent to 192.168.56.30"
+        }
+      ]
+    }
+  },
+  {
+    "case": "TC-06",
+    "description": "Normal use: browsing, downloads, file copies, pings",
+    "expected": "No alerts",
+    "actual": "8182 packets captured; 3 devices; 0 alert(s)",
+    "result": "PASS",
+    "evidence": {
+      "alerts": []
+    }
+  },
+  {
+    "case": "ST-05",
+    "description": "IDS keeps up with 30 minutes of busy normal traffic",
+    "expected": ">= 99% of the packets it needs reach NetWatch IDS",
+    "actual": "tcpdump captured 230,835 packets in total, 8,182 of them match the IDS capture filter; NetWatch IDS analysed 8,182 (100.0%)",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "ST-06",
+    "description": "SYN scan hidden inside busy download traffic",
+    "expected": "Port Scan alert (High) <= 10 s, no other alerts, >= 99% of needed packets analysed",
+    "actual": "1 High alert(s), 0 other; first alert 0.16 s after scan start; tcpdump captured 9,331 packets in total, 1,301 of them match the IDS capture filter; NetWatch IDS analysed 1,301 (100.0%)",
+    "result": "PASS",
+    "evidence": {
+      "latency": [
+        {
+          "alert_id": 1,
+          "saved_at": "2026-12-04 15:17:53.086",
+          "extra": "first attack packet -> trigger packet: 9.088 s | trigger packet -> alert saved: 0.009 s",
+          "seconds_after_attack_start": 0.158
+        }
+      ],
+      "alerts": [
+        {
+          "alert_id": 1,
+          "alert_time": "2026-12-04 15:17:53",
+          "alert_type": "Port Scan",
+          "level": "High",
+          "attacker_ip": "192.168.56.20",
+          "attacker_mac": "08:00:27:3a:9c:11",
+          "target_ip": "192.168.56.30",
+          "details": "21 different ports contacted in 10 seconds (SYN probes); 20 ports on target 192.168.56.30; 1 other host(s) also probed"
+        }
+      ]
+    }
+  },
+  {
+    "case": "LAB-SCRIPTS",
+    "description": "VirtualBox helper scripts lab/kali_attacks.sh + lab/ids_save_evidence.sh",
+    "expected": "attacks run, unknown case refused, evidence files saved with the alerts",
+    "actual": "kali_script_ran_TC-02=True, kali_script_ran_TC-04=True, kali_script_rejects_unknown_case=True, evidence_has_port_scan=True, evidence_has_critical_arp=True, evidence_files=True",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "TC-07",
+    "description": "SYN scan from a trusted device",
+    "expected": "No alert; packets ignored as trusted",
+    "actual": "0 alert(s); 1000 packets ignored because the sender is trusted",
+    "result": "PASS",
+    "evidence": {}
+  },
+  {
+    "case": "TC-08",
+    "description": "Dashboard shows latest alerts and the device list",
+    "expected": "Counts = database; every alert, device and level shown; auto-refresh present",
+    "actual": "3 alerts (Critical, High, Medium), 3 devices; checks: api_total_matches_db=True, all_alert_rows_shown=True, all_devices_shown=True, levels_shown=True, auto_refresh_tag=True",
+    "result": "PASS",
+    "evidence": {
+      "checks": {
+        "api_total_matches_db": true,
+        "all_alert_rows_shown": true,
+        "all_devices_shown": true,
+        "levels_shown": true,
+        "auto_refresh_tag": true
+      }
+    }
+  },
+  {
+    "case": "ST-01",
+    "description": "Speed: alert within 10 s of the attack starting (Table 12.2)",
+    "expected": "detection + dashboard refresh (2 s) <= 10 s",
+    "actual": "TC-02: 0.20 s; TC-02A: 0.15 s; TC-02B: 0.18 s; TC-02C: 0.15 s; TC-02D: 0.18 s; TC-03: 7.37 s; TC-04: 0.04 s; TC-05: 0.05 s; TC-07B: 0.03 s; ST-06: 0.16 s / worst 7.37 s + 2 s refresh = 9.37 s",
+    "result": "PASS",
+    "evidence": {}
+  }
+]
